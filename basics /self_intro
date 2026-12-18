@@ -1,0 +1,27 @@
+Here is a crisp, natural **60–90 second self-introduction** tailored to your 3 years of AMD experience, your tools, and your recent 3nm/5nm/6nm blocks—ready to speak directly on a Qualcomm interview call:
+
+---
+
+> "Hi, good morning / afternoon. Thank you for the opportunity.
+> I'm **Galipelli Sai Raghava**, and I have around **3 years of experience in Physical Design**, working primarily on **AMD client projects** across advanced nodes—**3nm, 5nm, and 6nm**.
+> 
+> 
+> I've handled block-level implementation from **Netlist-in to GDSII and Metal Tape Out (MTO)** using **Synopsys ICC2, Cadence Innovus, PrimeTime, Tempus, and Calibre**.
+> 
+> 
+> Most recently, I worked on the **MI450-AID** block in **3nm**, handling tiles with around **3M+ instances** running at **1.86 GHz**. My key focus areas there were congestion and timing convergence—using techniques like partial blockages and keep-out margins for hotspots, clock skewing for setup-hold conflicts, and fanout splitting to clean up EM/IR issues, along with functional and metal ECOs.
+> 
+> 
+> Prior to that, on the **MI350-XCD** 3nm block, I worked on **low-power multi-voltage implementation**—splitting power domains across regions, fixing UPF pin mismatches, and closing hold-critical paths. I've also worked on **6nm and 5nm AMD blocks** like **MI300-AID** and **SSN**, where I focused on latency reduction through skew grouping, timing closure, and DRC/LVS signoff.
+> 
+> 
+> I'm comfortable with both **PnR implementation and signoff closure**, and I'm really excited to bring that experience to the Qualcomm team."
+
+---
+
+### Quick Delivery Tips
+
+* **Keep the pace calm:** Pause briefly after mentioning *MI450-AID (3nm, 3M+ instances, 1.86 GHz)*—that gives the interviewer a natural anchor to dig into.
+
+
+* **Match their cue:** If they say *"keep it short,"* skip the *Prior to that* paragraph and jump straight to your closing line.
